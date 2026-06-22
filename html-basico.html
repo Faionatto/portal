@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Aprendendo HTML: Conceitos e Estrutura</h1>
+
+    <h2>O que é o HTML?</h2>
+    <p>HTML significa <strong>HyperText Markup Language</strong> (Linguagem de Marcação de Hipertexto).</p>
+    <ul>
+        <li><strong>Não é programação:</strong> Você não cria "lógica" (como contas matemáticas complexas), você apenas marca o que cada coisa é.</li>
+        <li><strong>A função:</strong> Ele diz ao navegador: "Isso aqui é um título", "Isso é um parágrafo", "Isso é um link".</li>
+    </ul>
+
+    <h2>A anatomia de uma Tag</h2>
+    <p>Quase tudo no HTML funciona em pares, como uma caixa com tampa:</p>
+    <ul>
+        <li><strong>Abertura:</strong> <code>&lt;tag&gt;</code> (Abre a caixa)</li>
+        <li><strong>Conteúdo:</strong> O texto ou imagem que vai dentro.</li>
+        <li><strong>Fechamento:</strong> <code>&lt;/tag&gt;</code> (Fecha a caixa com a barra <code>/</code>).</li>
+    </ul>
+
+    <h2>A Hierarquia (Pai e Filho)</h2>
+    <p>O HTML trabalha com "aninhamento". Se você coloca uma lista <code>&lt;li&gt;</code> dentro de uma navegação (<code>&lt;nav&gt;</code>), a <code>nav</code> é o pai e a <code>li</code> é o filho.</p>
+    <ul>
+        <li><strong>Dica de ouro:</strong> Se você abrir uma tag "filha", deve fechá-la antes de fechar a tag "pai".</li>
+    </ul>
+
+    <h2>Elementos Essenciais que você usou:</h2>
+    <ul>
+        <li><code>&lt;header&gt;</code> (Cabeçalho): É o topo do seu site. Onde geralmente vai o logo e o título principal.</li>
+        <li><code>&lt;nav&gt;</code> (Navegação): Indica para o Google: "Ei, aqui estão os links principais para andar pelo meu site".</li>
+        <li><code>&lt;ul&gt;</code> e <code>&lt;li&gt;</code> (Listas): A forma organizada de agrupar assuntos.</li>
+        <li><code>&lt;a&gt;</code> (Link/Âncora): É o que conecta a internet inteira. Sem a tag <code>&lt;a&gt;</code>, o seu site seria uma ilha isolada.</li>
+    </ul>
+
+    <h2>Boas Práticas (O que faz um bom dev)</h2>
+    <ul>
+        <li><strong>Semântica:</strong> Use a tag certa para a coisa certa. Não use um título <code>&lt;h1&gt;</code> só porque você quer o texto grande; use porque aquele é o assunto principal da página.</li>
+        <li><strong>Identação:</strong> É aquele espaço no começo da linha que você organiza com o <code>Shift + Alt + F</code>. Ele serve para que o código fique legível.</li>
+    </ul>
+</body>
+</html>

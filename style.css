@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+        margin: 0;
+        /* Garante que o corpo tenha no mínimo a altura da tela inteira */
+        min-height: 100%;
+        
+        /* O seu degradê */
+        background: radial-gradient(circle, rgb(252, 252, 252), rgb(1, 255, 234));
+        
+        /* FIXA o fundo para ele não "quebrar" quando você rola a página */
+        background-attachment: fixed;
+        
+        /* Evita que o fundo se repetir */
+        background-repeat: no-repeat;
+        
+        /* prenche todo o espaço disponível */
+        background-size: cover;
+
+}
+
+header{
+    background-color: rgb(4, 4, 4);
+    
+}
+
+h1{
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+
+.sub{
+    color: rgb(1, 255, 234);
+    text-align: center;
+}
+
+.Conteudo{
+    font-size: 40px;
+    margin-top: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+
+.sub3{
+    font-size: 40px;
+    margin-top: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.lista{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
